@@ -1,0 +1,14 @@
+D:\c#\SzallodaCLI\SzallodaCLI\bin\Debug\net8.0\SzallodaCLI.exe
+D:\c#\SzallodaCLI\SzallodaCLI\bin\Debug\net8.0\SzallodaCLI.deps.json
+D:\c#\SzallodaCLI\SzallodaCLI\bin\Debug\net8.0\SzallodaCLI.runtimeconfig.json
+D:\c#\SzallodaCLI\SzallodaCLI\bin\Debug\net8.0\SzallodaCLI.dll
+D:\c#\SzallodaCLI\SzallodaCLI\bin\Debug\net8.0\SzallodaCLI.pdb
+D:\c#\SzallodaCLI\SzallodaCLI\obj\Debug\net8.0\SzallodaCLI.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\SzallodaCLI\SzallodaCLI\obj\Debug\net8.0\SzallodaCLI.AssemblyInfoInputs.cache
+D:\c#\SzallodaCLI\SzallodaCLI\obj\Debug\net8.0\SzallodaCLI.AssemblyInfo.cs
+D:\c#\SzallodaCLI\SzallodaCLI\obj\Debug\net8.0\SzallodaCLI.csproj.CoreCompileInputs.cache
+D:\c#\SzallodaCLI\SzallodaCLI\obj\Debug\net8.0\SzallodaCLI.dll
+D:\c#\SzallodaCLI\SzallodaCLI\obj\Debug\net8.0\refint\SzallodaCLI.dll
+D:\c#\SzallodaCLI\SzallodaCLI\obj\Debug\net8.0\SzallodaCLI.pdb
+D:\c#\SzallodaCLI\SzallodaCLI\obj\Debug\net8.0\SzallodaCLI.genruntimeconfig.cache
+D:\c#\SzallodaCLI\SzallodaCLI\obj\Debug\net8.0\ref\SzallodaCLI.dll
